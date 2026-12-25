@@ -367,6 +367,10 @@ rules: #!replace
   - DOMAIN-SUFFIX,podcasts.apple.com,🚀 Proxy
   - DOMAIN-SUFFIX,podcastsservices.apple.com,🚀 Proxy
   - DOMAIN-SUFFIX,bookkeeper.itunes.apple.com,🚀 Proxy
+  - DOMAIN,account.apple.com,DIRECT
+  - DOMAIN,appleid.cdn-apple.com,DIRECT
+  - DOMAIN,idmsa.apple.com,DIRECT
+  - DOMAIN,gsa.apple.com,DIRECT
   - RULE-SET,apple,🍎 苹果
   # - RULE-SET,appletv,🍎 苹果
 
